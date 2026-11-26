@@ -1,0 +1,5 @@
+Method,Name,Error,Occurrences,First Seen,Last Seen
+POST,/ask,HTTPError('504 Server Error: Gateway Time-out for url: /ask'),545,2026-11-26T14:49:11Z,2026-11-26T14:50:45Z
+POST,/ask,"ChunkedEncodingError(ProtocolError('Connection broken: IncompleteRead(0 bytes read, 449 more expected)', IncompleteRead(0 bytes read, 449 more expected)))",1,2026-11-26T14:50:23Z,2026-11-26T14:50:23Z
+POST,/ask,HTTPError('503 Server Error: Service Unavailable for url: /ask'),4,2026-11-26T14:49:08Z,2026-11-26T14:50:48Z
+POST,/ask,"ChunkedEncodingError(ProtocolError('Connection broken: IncompleteRead(0 bytes read, 410 more expected)', IncompleteRead(0 bytes read, 410 more expected)))",1,2026-11-26T14:50:23Z,2026-11-26T14:50:23Z
